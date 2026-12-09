@@ -8,7 +8,7 @@ An interactive, snow-covered gingerbread village built with Three.js and made wi
 
 | Desktop (night) | Mobile (day) |
 | --- | --- |
-| ![Desktop view at night](./screenshots/desktop-night.png) | ![Mobile view during the day](./screenshots/mobile-day.png) |
+| ![Desktop view at night](./screenshots/desktop-night.svg) | ![Mobile view during the day](./screenshots/mobile-day.svg) |
 
 ## Preview locally
 
